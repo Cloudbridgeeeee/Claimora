@@ -1,0 +1,16 @@
+{
+  "name": "Claimora",
+  "short_name": "Claimora",
+  "description": "AI claims review software that extracts health insurance claim details, compares them with provider contracts and benefit rules, and flags duplicates, unusual billing and missing evidence for human reviewers.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f6fb",
+  "theme_color": "#f7f6fb",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
