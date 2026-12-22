@@ -1,23 +1,23 @@
 /* Brand tokens for Claimora. Plum and coral: serious about money, warm about care.
    Generated from the theme in src/config/business.ts. */
 @theme {
-  --font-display: "Figtree", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: "DM Serif Display", ui-serif, Georgia, serif;
   --font-sans: "Figtree", ui-sans-serif, system-ui, -apple-system, sans-serif;
   --font-mono: "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace;
 
-  --color-canvas: #f6f3f1;
-  --color-surface: #fcfafa;
-  --color-raised: #e6e3e2;
+  --color-canvas: #f4eee6;
+  --color-surface: #fbf9f6;
+  --color-raised: #e4dfd8;
   --color-ink: #161321;
-  --color-soft: #55525b;
-  --color-faint: #918e93;
+  --color-soft: #545058;
+  --color-faint: #908b8d;
   --color-line: #161321;
   --color-accent: #3b2f5c;
   --color-accent2: #ffb4a2;
-  --color-accent3: #f9ded6;
-  --color-mint: #dedade;
+  --color-accent3: #f8dacf;
+  --color-mint: #dcd5d4;
   --color-deep: #2a2242;
-  --color-on-accent: #f6f3f1;
+  --color-on-accent: #f4eee6;
   --color-good: #2f7d5b;
   --color-warn: #c98a1e;
   --color-bad: #c2412d;
@@ -29,6 +29,6 @@
 
 :root {
   color-scheme: light;
-  --display-weight: 650;
-  --display-tracking: -0.035em;
+  --display-weight: 400;
+  --display-tracking: -0.02em;
 }

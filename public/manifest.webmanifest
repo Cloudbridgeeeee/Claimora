@@ -4,8 +4,8 @@
   "description": "AI claims review software that extracts health insurance claim details, compares them with provider contracts and benefit rules, and flags duplicates, unusual billing and missing evidence for human reviewers.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#f6f3f1",
-  "theme_color": "#f6f3f1",
+  "background_color": "#f4eee6",
+  "theme_color": "#f4eee6",
   "icons": [
     {
       "src": "/favicon.svg",
