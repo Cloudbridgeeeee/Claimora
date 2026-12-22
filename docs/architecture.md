@@ -1,4 +1,4 @@
-# Claimora — proposed AWS architecture
+# Claimora: proposed AWS architecture
 
 Claimora is designed on AWS so sensitive health documents are processed securely, models run at claim volume, and every decision is traceable for audits.
 
@@ -59,20 +59,20 @@ Drafts clear, provider-facing explanations of adjustments based on the reviewer'
 
 ## Principles
 
-- **Health data protected** — Encrypted, access-controlled and kept in the region agreed with each payer.
-- **Rules are visible** — Every check names the contract term or benefit rule it applied.
-- **Scales with claims** — Serverless processing absorbs month-end peaks.
+- **Health data protected**. Encrypted, access-controlled and kept in the region agreed with each payer.
+- **Rules are visible**. Every check names the contract term or benefit rule it applied.
+- **Scales with claims**. Serverless processing absorbs month-end peaks.
 
 ## Safeguards
 
-- **Reviewers decide** — Claimora never approves or denies a claim on its own. A human reviewer makes every payment decision.
-- **Explained flags** — Each flag names the line, the rule and the evidence, so reviewers and providers can check it.
-- **No clinical judgement** — Claimora checks billing against contracts. It does not judge whether care was medically appropriate.
-- **Confidential by default** — Member health data is encrypted, minimised and access-logged throughout.
+- **Reviewers decide**. Claimora never approves or denies a claim on its own. A human reviewer makes every payment decision.
+- **Explained flags**. Each flag names the line, the rule and the evidence, so reviewers and providers can check it.
+- **No clinical judgement**. Claimora checks billing against contracts. It does not judge whether care was medically appropriate.
+- **Confidential by default**. Member health data is encrypted, minimised and access-logged throughout.
 
 ## MVP scope
 
-We start with a high-volume claim type such as outpatient care. Claimora extracts and checks each claim against your tariffs and benefits, and your reviewers make every decision — so we can measure turnaround and consistency.
+We start with a high-volume claim type such as outpatient care. Claimora extracts and checks each claim against your tariffs and benefits, and your reviewers make every decision, so we can measure turnaround and consistency.
 
 - Claim and document upload
 - Line-level extraction

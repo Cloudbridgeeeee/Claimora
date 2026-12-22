@@ -8,7 +8,7 @@ Marketing website and interactive product demonstration for Claimora.
 
 - Industry: AI, InsurTech, Document Automation
 - Founder: Kelechi Ndukwe (Founder & CEO)
-- Co-founder: Segun Adewumi (Co-founder & CTO)
+- Co-founder: Bimpe Fadeyi (Co-founder & CTO)
 - Co-founder: Fatima Lawan (Co-founder, Provider Relations)
 - Contact: kelechi@claimora.site
 - Business model: Per-claim processing
@@ -43,7 +43,7 @@ Requires Node 20 or later.
 
 | Route | Page |
 | --- | --- |
-| `/` | Home — problem, solution, features, workflow, AWS, safeguards, customers, MVP, pricing, team, roadmap, FAQ |
+| `/` | Home: problem, solution, features, workflow, AWS, safeguards, customers, MVP, pricing, team, roadmap, FAQ |
 | `/product` | Core features in detail |
 | `/how-it-works` | Step-by-step workflow |
 | `/use-cases` | Health maintenance organisations, State health insurance agencies, Private health insurers, Hospital billing departments |
@@ -57,7 +57,7 @@ Requires Node 20 or later.
 
 ## Editing content
 
-Everything — copy, founders, pricing, AWS services, theme colours and fonts, cursor and transition style, and the workspace data model — lives in `src/config/business.ts`. After changing the theme there, regenerate `src/theme.css` with the values shown in that file (or edit `src/theme.css` directly).
+Everything: copy, founders, pricing, AWS services, theme colours and fonts, cursor and transition style, and the workspace data model: lives in `src/config/business.ts`. After changing the theme there, regenerate `src/theme.css` with the values shown in that file (or edit `src/theme.css` directly).
 
 ## Deploying
 
