@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /workspace
 
-Sitemap: https://claimora.site/sitemap.xml
+Sitemap: https://claimora.fun/sitemap.xml

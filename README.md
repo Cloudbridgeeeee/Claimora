@@ -10,7 +10,7 @@ Marketing website and interactive product demonstration for Claimora.
 - Founder: Kelechi Ndukwe (Founder & CEO)
 - Co-founder: Bimpe Fadeyi (Co-founder & CTO)
 - Co-founder: Fatima Lawan (Co-founder, Provider Relations)
-- Contact: kelechi@claimora.site
+- Contact: kelechi@claimora.fun
 - Business model: Per-claim processing
 
 ## Stack
