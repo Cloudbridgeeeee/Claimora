@@ -5,6 +5,8 @@ export const business: Business = {
   name: 'Claimora',
   domain: 'claimora.fun',
   email: 'kelechi@claimora.fun',
+  address: '14 Adeola Odeku Street, Victoria Island, Lagos',
+  phone: { display: '0703 387 2545', tel: '+2347033872545' },
   tagline: 'Clearer claims. Faster informed reviews.',
   industries: ['AI', 'InsurTech', 'Document Automation'],
   description:
